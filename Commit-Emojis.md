@@ -4,3 +4,4 @@
 🐛 BUG FIX: <br>
 🚀 IMPROVEMENT: <br>
 📖 DOC: <br>
+🤏 SMALL CHANGE: <br>
