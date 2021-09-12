@@ -6,3 +6,4 @@
 🚀 IMPROVEMENT: <br>
 📖 DOC: <br>
 🤏 SMALL CHANGE: <br>
+↩️ ROLLBACK: <br>
